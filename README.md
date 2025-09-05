@@ -1,4 +1,4 @@
-# 03 Python und PyCharm Anfang
+# 03 Python, PyCharm und VSC
 Hier ist der Anfang markiert in welchem ich PyCharm verwende um einen Code zu schreiben, dann in VSC den Code in der Github Repo einzufügen.
 
 01: Code in PyCharm schreiben
